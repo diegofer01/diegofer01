@@ -20,6 +20,7 @@ For this university team project, I built a form where patients could record all
 
 ## [Rutas Turísticas de Popayán](https://github.com/diegofer01/Rutas-Popayan) · React frontend
 
+**[Try the interactive demo](https://diegofer01.github.io/Rutas-Popayan/)**
 [View the portfolio PDF](https://github.com/diegofer01/Rutas-Popayan/blob/main/Rutas_Popayan_Portfolio.pdf) · [Read the code excerpts](https://github.com/diegofer01/Rutas-Popayan/blob/main/Code.md)
 
 During my internship at SENA, I designed and built the entire visitor interface for a tourism website in Popayán. I used React and CSS Flexbox to create the homepage, route cards and reservation screen.
